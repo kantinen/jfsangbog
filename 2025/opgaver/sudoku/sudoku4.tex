@@ -1,0 +1,110 @@
+
+\documentclass[]{standalone}
+
+\usepackage{tikz}
+\usepackage{amsmath}
+
+\newcommand{\drawsudokugrid}{
+
+% thin lines
+\foreach \i in {1,...,8} {
+\draw[line width=0.6pt] (\i,0) -- (\i,9);
+\draw[line width=0.6pt] (0,\i) -- (9,\i);
+}
+% thick 3x3 block lines
+\draw[line width=1.5pt] (0,0) rectangle (9,9);
+\foreach \i in {3,6} {
+\draw[line width=1.5pt] (\i,0) -- (\i,9);
+\draw[line width=1.5pt] (0,\i) -- (9,\i);
+}
+}
+
+\begin{document}
+
+\begin{tikzpicture}[scale=0.6]
+\drawsudokugrid
+
+% Fill in numbers
+\node at (0.5,8.5) {7};
+
+
+
+\node at (4.5,8.5) {8};
+
+
+\node at (7.5,8.5) {4};
+
+
+
+
+\node at (3.5,7.5) {1};
+\node at (4.5,7.5) {5};
+
+
+\node at (7.5,7.5) {6};
+\node at (8.5,7.5) {8};
+
+\node at (1.5,6.5) {6};
+
+\node at (3.5,6.5) {9};
+\node at (4.5,6.5) {7};
+\node at (5.5,6.5) {3};
+\node at (6.5,6.5) {1};
+\node at (7.5,6.5) {5};
+
+
+\node at (1.5,5.5) {5};
+\node at (2.5,5.5) {6};
+
+
+
+
+
+\node at (8.5,5.5) {7};
+
+
+
+
+\node at (4.5,4.5) {6};
+\node at (5.5,4.5) {8};
+\node at (6.5,4.5) {4};
+\node at (7.5,4.5) {1};
+
+
+\node at (1.5,3.5) {4};
+\node at (2.5,3.5) {1};
+
+
+
+\node at (6.5,3.5) {5};
+\node at (7.5,3.5) {9};
+
+
+\node at (1.5,2.5) {2};
+\node at (2.5,2.5) {3};
+
+
+
+\node at (6.5,2.5) {8};
+
+
+\node at (0.5,1.5) {1};
+
+
+\node at (3.5,1.5) {8};
+\node at (4.5,1.5) {2};
+\node at (5.5,1.5) {7};
+
+\node at (7.5,1.5) {3};
+\node at (8.5,1.5) {5};
+\node at (0.5,0.5) {6};
+\node at (1.5,0.5) {8};
+
+
+\node at (4.5,0.5) {4};
+
+\node at (6.5,0.5) {9};
+\node at (7.5,0.5) {2};
+\node at (8.5,0.5) {1};
+\end{tikzpicture}
+\end{document}

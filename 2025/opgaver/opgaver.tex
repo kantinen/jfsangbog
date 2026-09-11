@@ -1,0 +1,162 @@
+\section{\huge{Bonusopgaver}}
+
+\subsection{Den hyggelige opgave}
+
+Forbind prikkerne.
+
+\begin{center}
+\includegraphics[width=.99\textwidth]{opgaver/forbind-prikkerne.pdf}
+\end{center}
+
+\newpage
+\subsection{Rus opgaven}
+Udtryk funktionen \texttt{fold} udelukkende ved hjælp af
+\texttt{foldBack} og uden eksplicit rekursion.
+Husk at \texttt{foldBack} og \texttt{fold} i F\# har typerne:
+
+\begin{align*}\small
+  \text{foldBack} &: ('T \rightarrow 'State \rightarrow 'State) \rightarrow 'T\ list \rightarrow 'State \rightarrow 'State\\
+  \text{fold} &: ('State \rightarrow 'T \rightarrow 'State) \rightarrow 'State \rightarrow 'T\ list \rightarrow 'State
+\end{align*}
+
+\subsection{Sudoku}
+Den følgende sudokuen har fire ulike løsninger.
+
+\begin{center}
+\includegraphics[width=.4\textwidth]{opgaver/sudoku/sudoku4.pdf} \hspace{0.4cm}
+\includegraphics[width=.4\textwidth]{opgaver/sudoku/sudoku4.pdf}
+\\[0.4cm]
+\includegraphics[width=.4\textwidth]{opgaver/sudoku/sudoku4.pdf} \hspace{0.4cm}
+\includegraphics[width=.4\textwidth]{opgaver/sudoku/sudoku4.pdf}
+\end{center}
+
+\newpage
+
+\subsection{De små opgaver}
+\vspace{-0.1cm}
+
+\subsubsection{Underopgave 0}
+\vspace{-0.2cm}
+
+Mads kan godt lide primtal, men kender kun primtallene op til 2. Hjælp ham
+ved at lave en F\# (eller SML) funktion, der finder alle primtal under 100.
+
+\subsubsection{Underopgave 1}
+
+Mads elsker IEEE standarder og har for nyligt fundet IEEE 754 til
+repræsentation af tal. Hjælp ham med at omskrive tallet $173.8$ til dets
+32-bit IEEE 754 repræsentation. Blev der mistet præcision?
+
+
+\subsubsection{Underopgave 2}
+\vspace{-0.2cm}
+
+Implementér en x64-simulator i C.
+
+Husk at indentere med mellemrum og ikke lave for lange linjer.
+
+\subsubsection{Underopgave 3}
+\vspace{-0.2cm}
+
+Håndkør følgende Whitespace-program og rapportér dets output:
+\begin{verbatim}
+
+
+
+
+
+
+
+
+
+\end{verbatim}
+\emph{(Fortsættes på næste side.)}
+
+\newpage
+\begin{verbatim}
+
+
+\end{verbatim}
+\subsection{De små opgaver (fortsat)}
+
+
+\subsubsection{Underopgave 4}
+\vspace{-0.2cm}
+Håndkør følgende Brainfuck-program og rapportér dets output:
+\begin{verbatim}
+++++[++++>---<]>+.--[-->+++<]>--.--[--->+<]>-.+[->+++<]
+>++.+++++++++++.+++.--------.++.++++++++++.--------.-[+
++>---<]>+.--[-->+++++<]>.+[------>+<]>-.+++++++++++++.+
++++++.-----------.+++++.---------.+.+++++++++.+++.-----
+--------.+++++++++.-----.+++++.-------.
+\end{verbatim}
+
+\subsubsection{Underopgave 5}
+er programmerne i underopgave 3 og 4 ækvivalente?
+
+\subsubsection{Underopgave 6}
+Geograf er kommet til at forvirre sig ind i kantinen og skriver nu i Word. Kan du hjælpe dem med at lære at skrive et ordentligt program?
+Hvad er kommandoen i \LaTeX\, til at gøre følgende:
+\begin{itemize}
+    \item Skifte til ny side
+    \\[0.4cm]
+    \item Indsætte et billede
+    \\[0.4cm]
+    \item Definere forfatterens navn
+\end{itemize}
+
+\newpage
+\subsection{Den AI generated}
+Julemandens nye \textbf{NisseCPU} kan kun udføre instruktioner, hvis den samtidig får småkager.  
+CPU'en forstår tre ekstremt begrænsede instruktioner:
+
+\begin{itemize}
+    \item \texttt{K} = spis en kage \hfill (+2 energi)
+    \item \texttt{S} = suk \hfill (-1 energi)
+    \item \texttt{H} = hop forvirret rundt \hfill (+0 energi)
+\end{itemize}
+
+Du får følgende tre programmer:
+
+\begin{enumerate}
+    \item \texttt{KSHK} \\
+    \item \texttt{HHSSK} \\
+    \item \texttt{KKKHS} \\
+\end{enumerate}
+
+\subsection*{Opgaver}
+
+\begin{enumerate}
+    \item Start ved \textbf{3 energi}. Beregn den samlede ``nisse-energi'' for hvert program.  
+          Hvis programmet slutter med \texttt{K}, tildeles der desuden \textbf{+5 dessertbonus}.
+    \item Find det program der giver \textbf{mest energi}.  
+          Hvis der er lighed, vinder programmet med flest \texttt{H}'er.
+    \item Tegn en lille nisse ved siden af den vindende kode.  
+          Der er ingen regler for tegningen.
+\end{enumerate}
+
+\newpage
+\subsection{Den skægge opgave}
+Julemanden er i gang med at pakke sine sække med gaver, 
+men da han lige har fejret sin -2.147.483.623 års fødselsdag, 
+kan han ikke løfte så meget som før. Derfor har han måttet prioritere, 
+hvilke børn der skal have gaver. Han har valgt at prioritere børnene baseret på deres opførsel.
+\\[2mm]
+Han har derfor fået udviklet et program til sin Nisse-computer\footnote{ bygget på en NisseCPU, altså den der kører på småkager og hopper forvirret rundt}
+, som kan tage et givent sæt af gaver med kendt vægt og opførsel og vælge,
+hvilke gaver der skal inkluderes i hans gavesæk, sådan at den holder sig under vægtgrænsen,
+men samtidig får den højest mulige samlede forældreformue.
+\\[2mm]
+Men da programmet er blevet udviklet af N****pany, 
+og computeren, der spiser småkager, er en ny 
+og utestet teknologi, er julemanden blevet usikker på, om Nisse-computeren regner rigtigt. 
+Han vil derfor gerne have en algoritme, der kan tjekke, 
+om løsningen virkelig er den mest optimale på en almindelig Turing-komplet computer. 
+Men da julen nærmer sig, vil han gerne have, at algoritmen kan tjekke løsningen i $O(n^2)$, 
+så han ikke skal vente til næste jul.
+\\[2mm]
+Kan du hjælpe julemanden med at finde en sådan algoritme.
+
+\vspace{0.5em}
+\textbf{\emph{NB:\@ Der udloddes en flaske snaps til den første som kommer op i
+baren med en korrekt besvarelse af denne opgave!}}
