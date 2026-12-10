@@ -1,0 +1,119 @@
+\section{\huge{Bonusopgaver}}
+
+\subsection{Den hyggelige opgave}
+
+Forbind prikkerne.
+
+\begin{center}
+\includegraphics[width=.99\textwidth]{opgaver/forbind-prikkerne.pdf}
+\end{center}
+
+\newpage
+\subsection{Rus opgaven}
+Udtryk funktionen \texttt{List.fold\_left} udelukkende ved hjælp af
+\texttt{List.fold\_right} og uden eksplicit rekursion.
+Husk at \texttt{List.fold\_right} og \texttt{List.fold\_left} i OCaml har typerne:
+
+\begin{align*}\small
+  \text{List.fold\_right} &: ('a \rightarrow 'b \rightarrow 'b) \rightarrow 'a\ list \rightarrow 'b \rightarrow 'b\\
+  \text{List.fold\_left} &: ('a \rightarrow 'b \rightarrow 'a) \rightarrow 'a \rightarrow 'b\ list \rightarrow 'a
+\end{align*}
+
+
+\subsection{Sudoku}
+Den følgende sudokuen har fire ulike løsninger.
+
+\begin{center}
+\includegraphics[width=.4\textwidth]{opgaver/sudoku/sudoku4.pdf} \hspace{0.4cm}
+\includegraphics[width=.4\textwidth]{opgaver/sudoku/sudoku4.pdf}
+\\[0.4cm]
+\includegraphics[width=.4\textwidth]{opgaver/sudoku/sudoku4.pdf} \hspace{0.4cm}
+\includegraphics[width=.4\textwidth]{opgaver/sudoku/sudoku4.pdf}
+\end{center}
+
+\newpage
+
+\subsection{De små opgaver}
+\vspace{-0.1cm}
+
+\subsubsection{Underopgave 000}
+
+Mads elsker IEEE standarder og har for nyligt fundet IEEE 754 til
+repræsentation af tal. Hjælp ham med at omskrive tallet $173.8$ til dets
+32-bit IEEE 754 repræsentation. Blev der mistet præcision?
+
+\subsubsection{Underopgave 001}
+\vspace{-0.2cm}
+
+Implementér en x64-simulator i C.
+
+Husk at indentere med mellemrum og ikke lave for lange linjer.
+
+\subsubsection{Underopgave 010}
+\vspace{-0.2cm}
+
+Håndkør følgende Whitespace-program og rapportér dets output:
+\begin{verbatim}
+
+
+\end{verbatim}
+%\emph{(Fortsættes på næste side.)}
+
+\newpage
+\begin{verbatim}
+
+
+\end{verbatim}
+\subsection{De små opgaver (fortsat)}
+
+
+\subsubsection{Underopgave 011}
+\vspace{-0.2cm}
+Håndkør følgende Brainfuck-program og rapportér dets output:
+\begin{verbatim}
+++++++++++[>+>+++>+++++++>++++++++++<<<<-
+]>>>--.++++++++++.+++++++.---.<++++++++++
+++++++.>--------------.+++++++.<<.
+\end{verbatim}
+
+\subsubsection{Underopgave 100}
+er programmerne i underopgave 3 og 4 ækvivalente?
+
+\subsubsection{Underopgave 101}
+Som storkunde hos internetudbyderen IP Factory har du har fået tildelt IP-adresseblokken 200.23.18.0/23.
+Hvor mange forskellige IP-adresser råder du over? Angiv også den højeste og den laveste IP-adresse i dit råderum.
+
+\subsubsection{Underopgave 110}
+Hvilken af nedenstående farver er mest brugervenlig?:
+\begin{center}
+\hspace*{.5cm} 1. engleblå \hspace*{.5cm} 2. koboltblå \hspace*{.5cm} 3. azurblå\hspace*{.5cm}
+\end{center}
+Skriv derefter en 70-siders rapport hvori du diskuterer designet af et valgfri
+it-system som benytter den mest brugervenlige farve.
+Referer relevant litteratur hvor du kan finde plads!
+
+
+\newpage
+\subsection{Den skægge opgave}
+Julemanden er i gang med at pakke sine sække med gaver, 
+men da han lige har fejret sin -2.147.483.623 års fødselsdag, 
+kan han ikke løfte så meget som før. Derfor har han måttet prioritere, 
+hvilke børn der skal have gaver. Han har valgt at prioritere børnene baseret på deres forældres formue.
+\\[2mm]
+Han har derfor fået udviklet et program til sin Nisse-computer, som kan tage et givent sæt af gaver med kendt vægt og forældres formue og finde,
+hvilke gaver der skal inkluderes i hans gavesæk, sådan at den holder sig under vægtgrænsen,
+men samtidig får den højest mulige samlede forældreformue.
+\\[2mm]
+Men da programmet er blevet udviklet af N****pany, 
+og computerer, der spiser småkager, er en ny 
+og utestet teknologi, er julemanden blevet usikker på, om Nisse-computeren regner rigtigt. 
+Han vil derfor gerne have en algoritme, der kan tjekke, 
+om løsningen virkelig er den mest optimale på en almindelig Turing-komplet computer. 
+Men da julen nærmer sig, vil han gerne have, at algoritmen kan tjekke løsningen i $O(n^2)$, 
+så han ikke skal vente til næste jul.
+\\[2mm]
+Kan du hjælpe julemanden med at finde en sådan algoritme.
+
+\vspace{0.5em}
+\textbf{\emph{NB:\@ Der udloddes en flaske snaps til den første som kommer op i
+baren med en korrekt besvarelse af denne opgave!}}
